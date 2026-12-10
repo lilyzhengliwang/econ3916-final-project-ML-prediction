@@ -1,0 +1,43 @@
+{
+  "features": [
+    "log_reading_prev",
+    "exceed_prev",
+    "no_prev",
+    "log_rain_24h",
+    "log_rain_48h",
+    "air_temp_mean",
+    "humidity_mean",
+    "wind_speed_mean",
+    "onshore_wind_mean",
+    "solar_mean",
+    "pressure_mean",
+    "beach"
+  ],
+  "threshold": 0.6017621491479476,
+  "prev_median": 2.0253058652647704,
+  "beaches": [
+    "12th Street",
+    "57th Street",
+    "63rd Street",
+    "Calumet",
+    "Foster",
+    "Hartigan (Albion)",
+    "Howard",
+    "Humboldt",
+    "Leone",
+    "Margaret T Burroughs (31st)",
+    "Marion Mahony Griffin (Jarvis)",
+    "Montrose",
+    "North Avenue",
+    "Oak Street",
+    "Oakwood",
+    "Ohio Street",
+    "Osterman",
+    "Rainbow",
+    "Rogers",
+    "South Shore"
+  ],
+  "test_precision": 0.126,
+  "test_recall": 0.442,
+  "test_base_rate": 0.04476792090085142
+}

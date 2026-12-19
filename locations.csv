@@ -1,0 +1,10 @@
+sensor_name,sensor_type,latitude,longitude,location
+Calumet Beach,Water,41.714739000000002,-87.527355999999997,"{'latitude': '41.714739', 'longitude': '-87.527356'}"
+63rd Street Weather Station,Weather,41.780991999999998,-87.572619000000003,"{'latitude': '41.780992', 'longitude': '-87.572619'}"
+63rd Street Beach,Water,41.784560999999997,-87.571453000000005,"{'latitude': '41.784561', 'longitude': '-87.571453'}"
+Oak Street Weather Station,Weather,41.901997000000001,-87.622816999999998,"{'latitude': '41.901997', 'longitude': '-87.622817'}"
+Foster Weather Station,Weather,41.976464,-87.647525000000002,"{'latitude': '41.976464', 'longitude': '-87.647525'}"
+Montrose Beach,Water,41.969093999999998,-87.638002999999998,"{'latitude': '41.969094', 'longitude': '-87.638003'}"
+Osterman Beach,Water,41.987675000000003,-87.651008000000004,"{'latitude': '41.987675', 'longitude': '-87.651008'}"
+Ohio Street Beach,Water,41.894328000000002,-87.613083000000003,"{'latitude': '41.894328', 'longitude': '-87.613083'}"
+Rainbow Beach,Water,41.760147000000003,-87.550081000000006,"{'latitude': '41.760147', 'longitude': '-87.550081'}"
